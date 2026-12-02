@@ -79,6 +79,7 @@ const EditTrackForm = ({
   const [disctotal, setDisctotal] = useState(track.disctotal);
   const [trackNo, setTrackNo] = useState(track.track);
   const [tracktotal, setTracktotal] = useState(track.tracktotal);
+  const [genre, setGenre] = useState(track.genre);
   const [isSaving, setIsSaving] = useState(false);
 
   const handleSave = async () => {
@@ -93,6 +94,7 @@ const EditTrackForm = ({
     if (disctotal.trim() !== track.disctotal) edits.disctotal = disctotal.trim();
     if (trackNo.trim() !== track.track) edits.track = trackNo.trim();
     if (tracktotal.trim() !== track.tracktotal) edits.tracktotal = tracktotal.trim();
+    if (genre.trim() !== track.genre) edits.genre = genre.trim();
 
     if (Object.keys(edits).length === 0) {
       dispatch('layer', null);
@@ -246,6 +248,16 @@ const EditTrackForm = ({
               onChange={(e) => setTracktotal(e.target.value)}
             />
           </div>
+        </div>
+
+        <div>
+          <div className="text-xs text-gray-500 mb-1">Genre</div>
+          <input
+            className="bg-bg-main border border-gray-700 rounded-md p-2 text-sm w-full"
+            placeholder="leave empty to clear"
+            value={genre}
+            onChange={(e) => setGenre(e.target.value)}
+          />
         </div>
       </div>
 

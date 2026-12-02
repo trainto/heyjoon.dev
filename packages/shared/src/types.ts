@@ -117,6 +117,7 @@ export type LibraryTrack = {
   disctotal: string;
   track: string;
   tracktotal: string;
+  genre: string;
 };
 
 export type LibraryTrackEdits = {
@@ -130,4 +131,5 @@ export type LibraryTrackEdits = {
   disctotal?: string;
   track?: string;
   tracktotal?: string;
+  genre?: string;
 };
