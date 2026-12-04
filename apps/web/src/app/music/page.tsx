@@ -151,7 +151,7 @@ const EditTrackForm = ({
 
   return (
     <div className="flex flex-col max-h-[70vh]">
-      <div className="space-y-3 overflow-y-auto dark-scroller">
+      <div className="space-y-3 overflow-y-auto dark-scroller -mr-3 pr-3">
         <div>
           <div className="text-xs text-gray-500 mb-1">Title</div>
           <input

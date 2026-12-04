@@ -5,7 +5,7 @@
   }
 
   &::-webkit-scrollbar-thumb {
-    @apply bg-brand1;
+    @apply bg-gray-500;
   }
 }
 
