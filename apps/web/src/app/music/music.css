@@ -1,3 +1,14 @@
+.dark-scroller {
+  &::-webkit-scrollbar {
+    @apply bg-bg-main;
+    width: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    @apply bg-brand1;
+  }
+}
+
 .modal-container {
   position: fixed;
   width: 100vw;
