@@ -75,6 +75,7 @@ const EditTrackForm = ({
   const [albumartist, setAlbumartist] = useState(track.albumartist);
   const [year, setYear] = useState(track.year);
   const [mbAlbumId, setMbAlbumId] = useState(track.mbAlbumId);
+  const [mbArtistId, setMbArtistId] = useState(track.mbArtistId);
   const [disc, setDisc] = useState(track.disc);
   const [disctotal, setDisctotal] = useState(track.disctotal);
   const [trackNo, setTrackNo] = useState(track.track);
@@ -90,6 +91,7 @@ const EditTrackForm = ({
     if (albumartist.trim() !== track.albumartist) edits.albumartist = albumartist.trim();
     if (year.trim() !== track.year) edits.year = year.trim();
     if (mbAlbumId.trim() !== track.mbAlbumId) edits.mbAlbumId = mbAlbumId.trim();
+    if (mbArtistId.trim() !== track.mbArtistId) edits.mbArtistId = mbArtistId.trim();
     if (disc.trim() !== track.disc) edits.disc = disc.trim();
     if (disctotal.trim() !== track.disctotal) edits.disctotal = disctotal.trim();
     if (trackNo.trim() !== track.track) edits.track = trackNo.trim();
@@ -203,6 +205,16 @@ const EditTrackForm = ({
             placeholder="leave empty to clear"
             value={mbAlbumId}
             onChange={(e) => setMbAlbumId(e.target.value)}
+          />
+        </div>
+
+        <div>
+          <div className="text-xs text-gray-500 mb-1">MusicBrainz Artist Id</div>
+          <input
+            className="bg-bg-main border border-gray-700 rounded-md p-2 text-sm w-full"
+            placeholder="leave empty to clear"
+            value={mbArtistId}
+            onChange={(e) => setMbArtistId(e.target.value)}
           />
         </div>
 

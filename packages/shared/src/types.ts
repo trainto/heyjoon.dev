@@ -113,6 +113,7 @@ export type LibraryTrack = {
   albumartist: string;
   year: string;
   mbAlbumId: string;
+  mbArtistId: string;
   disc: string;
   disctotal: string;
   track: string;
@@ -127,6 +128,7 @@ export type LibraryTrackEdits = {
   albumartist?: string;
   year?: string;
   mbAlbumId?: string;
+  mbArtistId?: string;
   disc?: string;
   disctotal?: string;
   track?: string;
